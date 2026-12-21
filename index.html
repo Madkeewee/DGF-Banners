@@ -29,7 +29,7 @@ const a=card.querySelector('a');a.href=URL.createObjectURL(new Blob([item.code],
 card.querySelector('button').onclick=()=>copy(item,card);grid.append(card)
 });
 function render(){items.forEach((item,i)=>grid.children[i].querySelector('img').src=paused?item.png:item.gif||item.png)}
-render()};render();
+render();
 const filters=document.querySelectorAll('nav button');
 filters.forEach((btn,n)=>btn.onclick=()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));items.forEach((item,i)=>grid.children[i].hidden=n===1?!!item.gif:n===2?!item.gif:false)})
 
